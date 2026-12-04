@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+.ipynb_checkpoints/
+
+# Secrets, keys, certificates
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.p8
+*certs/
+private/
+secrets/
+*_private*
+*.token
+
+# Databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Captures and large artifacts
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.7z
+*.tar
+*.gz
+*.mp4
+*.mov
+
+# Runtime and generated evidence
+results/raw/
+results/logs/
+var/
+certs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
