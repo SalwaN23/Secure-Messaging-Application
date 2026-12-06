@@ -29,8 +29,13 @@ keys.
 
 ## 3. Adversaries
 
-TODO: describe the passive eavesdropper, active MITM, curious or compromised
-server, device thief and malicious authenticated user, with their capabilities.
+| Adversary | Capabilities |
+|---|---|
+| Passive network eavesdropper | Reads all traffic on the wire. |
+| Active network attacker / MITM | Can intercept, modify, drop, replay and reorder traffic. |
+| Curious or compromised server | Reads its database, can drop, replay or reorder messages, and can substitute published public keys. |
+| Device thief | Obtains the on-disk keystore of a user. |
+| Malicious authenticated user | Tries to impersonate another user or replay accepted messages. |
 
 ## 4. Trust boundaries
 
