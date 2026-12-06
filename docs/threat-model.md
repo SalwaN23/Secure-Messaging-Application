@@ -18,8 +18,14 @@ keys.
 
 ## 2. Assets
 
-TODO: list assets (message contents, private keys, passwords, user-to-key
-binding, sessions, metadata) and why each matters.
+| Asset | Why it matters |
+|---|---|
+| Message contents | The primary confidentiality target. |
+| Private keys (RSA decryption, Ed25519 signing) | Compromise breaks confidentiality and authenticity. |
+| Passwords and passphrases | Protect accounts and the encrypted keystore. |
+| Public key directory / user-to-key binding | Correct binding prevents impersonation and key substitution. |
+| Session tokens | Grant authenticated access to the relay. |
+| Metadata (who, when, size) | Partially exposed; minimizing and bounding it matters. |
 
 ## 3. Adversaries
 
