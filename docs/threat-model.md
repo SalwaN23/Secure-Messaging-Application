@@ -39,8 +39,16 @@ keys.
 
 ## 4. Trust boundaries
 
-TODO: describe the client device, server, network and public key directory
-boundaries and what is trusted where.
+- **Client device**: trusted while running; the keystore on disk is encrypted
+  and only decrypted in memory with the user's passphrase.
+- **Server**: trusted only for availability — to deliver messages and enforce
+  account authentication. It is never trusted for confidentiality, integrity or
+  the user-to-key binding. A compromised server can replay, drop, reorder and
+  substitute public keys.
+- **Network**: untrusted; TLS protects transport in addition to end-to-end
+  encryption.
+- **Public key directory**: untrusted for binding; users verify fingerprints
+  out-of-band on first use (trust-on-first-use) and are alerted on change.
 
 ## 5. Assumptions
 
