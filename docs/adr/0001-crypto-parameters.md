@@ -41,8 +41,9 @@ that the protocol, client and server rely on.
   valid message to another user or replaying it in another context.
 - No forward secrecy by default: a leaked long-term private key exposes past
   messages unless the optional X25519 extension is implemented.
-- RSA-3072 keys and signatures add size and CPU overhead compared with modern
-  elliptic-curve-only designs.
+- RSA-3072 is used only for key wrapping, not for signing (Ed25519 handles
+  signatures) or bulk encryption (AES-256-GCM does); its larger keys add some
+  size and CPU overhead compared with elliptic-curve key exchange.
 - Argon2id parameters must be tuned for the deployment hardware.
 - Metadata protection, key revocation and multi-device support remain out of
   scope (see the threat model).
